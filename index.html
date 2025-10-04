@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Design</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">MyPortfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" 
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="text-center p-4">
+    <h1 class="main-heading">Welcome to My Portfolio</h1>
+    <p class="lead">This is a responsive portfolio page built with Media Queries and Bootstrap Grid.</p>
+  </header>
+
+  <section>
+    <div class="box-container">
+      <div class="boxes box1">Box 1</div>
+      <div class="boxes box2">Box 2</div>
+      <div class="boxes box3">Box 3</div>
+    </div>
+  </section>
+
+  <section class="container my-4">
+    <div class="row text-center">
+      <div class="col-md-4 col-sm-6 col-12 box bg-primary text-white">💻 Projects</div>
+      <div class="col-md-4 col-sm-6 col-12 box bg-success text-white">📸 Gallery</div>
+      <div class="col-md-4 col-sm-12 col-12 box bg-warning text-dark">📞 Contact</div>
+    </div>
+  </section>
+
+  <main class="container my-5">
+    <div class="row">
+      <div class="col-md-8">
+        <h2>My Projects</h2>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="card h-100">
+              <img src="2.jpeg" class="card-img-top" alt="Project 1">
+              <div class="card-body">
+                <h5 class="card-title">Project One</h5>
+                <p class="card-text">Creative concept for a digital portfolio — clean, colorful, and designed with attention to details.</p>
+                <a href="#" class="btn btn-dark">View Project</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card h-100">
+              <img src="3.jpeg" class="card-img-top" alt="Project 2">
+              <div class="card-body">
+                <h5 class="card-title">Project Two</h5>
+                <p class="card-text">A minimalist website layout built to practice Bootstrap grid system and responsive components.</p>
+                <a href="#" class="btn btn-dark">View Project</a>
+              </div>
+            </div>
+          </div>
+          <div class="card mb-6">
+            <div class="card h-100">
+              <img src="1.jpg" class="card-img-top" alt="Project 3">
+              <div class="card-body">
+                <h5 class="card-title">Project Three</h5>
+                <p class="card-text">A modern design concept featuring responsive layouts and animations.</p>
+                <a href="#" class="btn btn-dark">View Project</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+
+      <div class="col-md-4">
+        <div class="about-section shadow-sm">
+          <h2>About Me</h2>
+          <p>Hello! My name is Altynay Zhumagazykyzy, and this is my portfolio page. Here you can find my projects and contact info.</p>
+          <h3>Contact</h3>
+          <ul class="list-unstyled">
+            <li>Email: 241592@astanait.edu.kz</li>
+            <li>Phone: +7 708 714 3715</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2025 MyPortfolio | All Rights Reserved</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
